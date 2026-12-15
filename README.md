@@ -1,5 +1,5 @@
 주요 역량
-|Category|Technologies|
+|분류|기술|
 |-----------------------|---------------------------|
 |Language|<img src="https://img.shields.io/badge/C-A8B9CC?&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/C++-00599C?&logo=cplusplus&logoColor=white"/> <img src="https://img.shields.io/badge/Rust-000000?&logo=rust&logoColor=white"/>|
 |OS|<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=Ubuntu&logoColor=white"/> <img src="https://img.shields.io/badge/Windows-00A4EF?"/>|
